@@ -61,6 +61,20 @@ The video button opens the repository's existing `assets/videos/hero.mp4` media 
 
 ---
 
+## Detection gallery and reading paths
+
+| Visual inspection question | Model-assisted interpretation | Review requirement |
+|---|---|---|
+| Where are road markings? | Locate candidate lines, arrows or crossing markings using the selected marking checkpoint. | Inspect occlusion, faded paint and perspective. |
+| Where is pavement damaged? | Locate candidate cracks and potholes using the damage checkpoint. | Check shadows, texture, false alarms and missed defects. |
+| Which model is appropriate? | Select the model and task; compare evidence on an identical validation split. | Verify class mapping, confidence thresholds and performance provenance. |
+
+[Watch the existing project media](assets/videos/hero.mp4) · [See the animated visual explainer](docs/road-inspection-storyboard.svg) · [Inspect the application](app.py) · [Explore the research repository](https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO)
+
+The two road repositories have separate documentation and potentially different reported evaluation contexts. Review their checkpoint and dataset details before comparing numbers.
+
+---
+
 ## Visual research atlas
 
 <p align="center"><img src="docs/research-system-atlas.svg" alt="Road Safety Intelligence conceptual detection and implementation map" width="100%"></p>
