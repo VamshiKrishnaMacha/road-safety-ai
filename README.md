@@ -32,6 +32,24 @@ short_description: "AI-powered Road Marking, Crack and Pothole Detection System"
 
 ---
 
+## Visual research atlas
+
+<p align="center"><img src="docs/research-system-atlas.svg" alt="Road Safety Intelligence conceptual detection and implementation map" width="100%"></p>
+
+A task-routed computer vision application for infrastructure inspection, with a Streamlit interface, task-specific YOLO checkpoints, container definitions and experiment-tracking components. This visual is a logical component map, not proof of a live production deployment.
+
+<p align="center"><a href="#technical-architecture"><img src="https://img.shields.io/badge/EXPLORE-ARCHITECTURE-0F766E?style=for-the-badge" alt="Architecture"></a> <a href="#repository-structure"><img src="https://img.shields.io/badge/BROWSE-SOURCE-2563EB?style=for-the-badge" alt="Source"></a> <a href="#docker-deployment"><img src="https://img.shields.io/badge/ENGINEERING-DETAILS-334155?style=for-the-badge" alt="Details"></a></p>
+
+**Technical competencies:** Computer Vision, Object Detection, YOLOv8, YOLOv11, Ultralytics, PyTorch, OpenCV, Road Damage Detection, Road Marking Detection, Multi-Model Inference, Bounding Box Localization, Confidence Thresholding, Non-Maximum Suppression, Streamlit, Docker, Docker Compose, MLflow, MLOps, Model Serving, Experiment Tracking, Reproducible Inference.
+
+<details><summary><b>Validation context and engineering considerations</b></summary>
+
+Review the existing architecture diagrams, runtime entry points, model artifacts and deployment instructions below. For a production validation package, independently verify checkpoint availability, per-class AP, confidence thresholds, latency distributions, hardware configuration, domain shift and failure recovery. Existing reported benchmark numbers were not independently rerun in this documentation update.
+
+</details>
+
+---
+
 ## Executive Summary
 
 The Road Safety Intelligence Platform is a production-ready computer vision system built for automated road infrastructure inspection at enterprise scale. It orchestrates multi-model YOLO inference pipelines -- leveraging both YOLOv8 and YOLOv11 architectures -- to identify and classify road markings and surface damages in real time. The platform is fully containerized with Docker, ships with MLflow experiment tracking integration, and is deployable to Hugging Face Spaces, enabling municipal engineers, transportation agencies, and infrastructure researchers to assess road network health without manual inspection.
