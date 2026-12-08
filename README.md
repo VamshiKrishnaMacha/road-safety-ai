@@ -32,6 +32,35 @@ short_description: "AI-powered Road Marking, Crack and Pothole Detection System"
 
 ---
 
+## Experience the inspection workflow
+
+<p align="center"><img src="docs/road-inspection-storyboard.svg" alt="Conceptual before and after road scene showing unannotated footage and candidate marking, crack and pothole bounding boxes" width="100%"></p>
+
+### Why this project matters
+
+A road inspection team must identify deteriorating surface conditions and worn markings from visual evidence. Subtle cracks, damaged pavement and inconsistent visibility can make manual frame-by-frame review difficult. The project explores computer vision as a way to surface candidate observations for human review, not as a replacement for engineering inspection.
+
+### How the solution works
+
+The application provides a Streamlit interface for visual inspection. Task-specific YOLO checkpoints can be selected for road marking or damage detection; detected regions are represented as annotated outputs. The storyboard above is an original illustration of that mechanism, not a screenshot or a measured model result.
+
+<p align="center">
+<a href="assets/videos/hero.mp4"><img alt="Open existing project video" src="https://img.shields.io/badge/OPEN-PROJECT%20VIDEO-0F766E?style=for-the-badge&logo=youtube&logoColor=white"></a>
+<a href="#architecture"><img alt="Architecture" src="https://img.shields.io/badge/EXPLORE-ARCHITECTURE-2563EB?style=for-the-badge"></a>
+<a href="#quick-start"><img alt="Quick start" src="https://img.shields.io/badge/TRY-THE%20PROJECT-334155?style=for-the-badge"></a>
+</p>
+
+The video button opens the repository's existing `assets/videos/hero.mp4` media file. Its contents have not been independently reviewed here. The detailed architecture, configuration, repository tree and deployment instructions remain below.
+
+| Inspection stage | What the reader should understand |
+|---|---|
+| Visual input | Source imagery is the evidence; lighting and perspective affect visibility. |
+| Task routing | Different detection objectives require appropriate checkpoints and class definitions. |
+| Detection | Bounding-box locations and class scores are candidates, not guaranteed defects. |
+| Human review | A reviewer can inspect the annotated output; validate false positives and missed detections before operational use. |
+
+---
+
 ## Visual research atlas
 
 <p align="center"><img src="docs/research-system-atlas.svg" alt="Road Safety Intelligence conceptual detection and implementation map" width="100%"></p>
