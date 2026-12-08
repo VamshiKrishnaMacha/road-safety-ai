@@ -36,6 +36,10 @@ short_description: "AI-powered Road Marking, Crack and Pothole Detection System"
 
 <p align="center"><img src="docs/road-inspection-storyboard.svg" alt="Conceptual before and after road scene showing unannotated footage and candidate marking, crack and pothole bounding boxes" width="100%"></p>
 
+<p align="center"><img src="docs/demos/road-inspection-concept.gif" alt="Original animated conceptual demo showing a raw road scene, a scanning phase and candidate bounding boxes" width="85%"></p>
+
+*Animated GIF: raw scene → scan visualization → candidate boxes. This is an original illustrated teaching sequence, not recorded model inference. [Open the existing project video](assets/videos/hero.mp4) for repository media.*
+
 ### Why this project matters
 
 A road inspection team must identify deteriorating surface conditions and worn markings from visual evidence. Subtle cracks, damaged pavement and inconsistent visibility can make manual frame-by-frame review difficult. The project explores computer vision as a way to surface candidate observations for human review, not as a replacement for engineering inspection.
